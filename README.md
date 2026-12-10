@@ -62,4 +62,7 @@ git clone https://github.com/Anika-Patrick/Wk1_Task1_Portfolio.git
 - LinkedIn: https://www.linkedin.com/in/anika-patrick-42481b298
 - GitHub: https://github.com/Anika-Patrick
 
+7. Live Website:
+   https://anika-patrick.github.io/Wk1_Task1_Portfolio/
+
 Developed by Anika Patrick as part of the Week1- WeIntern internship assignment.
